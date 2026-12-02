@@ -1,0 +1,62 @@
+name: Повідомити про проблему
+description: Англійський текст, одруківка, різні назви, обрізаний підпис або проблема запуску.
+title: "[Помилка] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Вкажи версії й опиши, де видно проблему. Повідомлення публічні. Перед додаванням знімка чи уривка журналу приховай імена, адреси серверів і приватні шляхи.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Тип проблеми
+      options:
+        - Неперекладений англійський текст
+        - Одруківка, суржик або невдалий переклад
+        - Різна назва одного предмета (квест / JEI / книга / інвентар)
+        - Текст обрізано або замість підстановки видно %s
+        - Гра вилітає або не запускається
+        - Не вдається встановити або оновити українізатор
+        - Інша проблема
+    validations:
+      required: true
+
+  - type: input
+    id: modpack_version
+    attributes:
+      label: Версія FTB Evolution 2
+      placeholder: Номер версії у твоєму лаунчері
+    validations:
+      required: true
+
+  - type: input
+    id: mod_version
+    attributes:
+      label: Версія Evolution 2 UA
+      description: Версію видно в меню Mods або в назві файла українізатора.
+      placeholder: Номер версії з меню Mods або з назви файла
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Де видно проблему?
+      description: Вкажи назву мода, квесту, сторінки або екрана. Якщо гра не запускається, вкажи лаунчер.
+      placeholder: Наприклад, заголовок у книзі Just Dire Things
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Що сталося?
+      description: Опиши, що ти зробив і що побачив. Якщо гра не запускається, додай короткий уривок помилки. Сюди можна перетягнути знімок екрана.
+      placeholder: |
+        Що зробив
+        Що побачив
+        Чого очікував
+    validations:
+      required: true

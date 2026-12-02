@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Як встановити українізатор
+    url: https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/blob/main/docs/INSTALL_UK.md
+    about: Встановлення, оновлення та допомога для популярних лаунчерів.
