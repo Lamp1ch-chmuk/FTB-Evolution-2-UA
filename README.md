@@ -2,7 +2,7 @@
 
 **Evolution 2 UA** — неофіційний українізатор модпаку **FTB Evolution 2** для Minecraft Java Edition. Перекладає квести, книги, меню, підказки й назви предметів.
 
-**Версія модпаку 1.12.0** · **Evolution 2 UA 0.3.15** · Minecraft 26.1.2 · NeoForge 26.1.2.130
+**Версія модпаку 1.12.0** · **Evolution 2 UA 0.3.16** · Minecraft 26.1.2 · NeoForge 26.1.2.130
 
 [**Завантажити українізатор**](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases/latest) · [Попередні випуски](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases) · [Посібник зі встановлення](docs/INSTALL_UK.md) · [Повідомити про проблему](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/issues/new?template=bug_report.yml)
 
