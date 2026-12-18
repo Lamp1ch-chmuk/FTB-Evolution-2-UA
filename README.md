@@ -2,9 +2,11 @@
 
 **Evolution 2 UA** — неофіційний українізатор модпаку **FTB Evolution 2** для Minecraft Java Edition. Перекладає квести, книги, меню, підказки й назви предметів.
 
-**Версія модпаку 1.12.0** · **Evolution 2 UA 0.3.18** · Minecraft 26.1.2 · NeoForge 26.1.2.130
+**FTB Evolution 2 1.13.0** · **Evolution 2 UA 0.3.19** · Minecraft 26.1.2 · NeoForge 26.1.2.130
 
-[**Завантажити українізатор**](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases/latest) · [Попередні випуски](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases) · [Посібник зі встановлення](docs/INSTALL_UK.md) · [Повідомити про проблему](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/issues/new?template=bug_report.yml)
+[**Завантажити 0.3.19 для модпаку 1.13.0**](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases/tag/v0.3.19) · [Посібник зі встановлення](docs/INSTALL_UK.md) · [Повідомити про проблему](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/issues/new?template=bug_report.yml)
+
+Граєш на **1.12.0**? Завантаж [Evolution 2 UA 0.3.18](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases/tag/v0.3.18). Для інших версій модпаку переглянь [усі випуски](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases).
 
 ![Evolution 2 UA. Кам’яний напис над полем соняшників та реактором Colossal Reactors](docs/assets/evolution-2-ua-banner.webp)
 
