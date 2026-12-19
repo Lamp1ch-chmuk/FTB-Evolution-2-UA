@@ -79,7 +79,7 @@
 
 | Версія FTB Evolution 2 | Український переклад |
 | --- | --- |
-| **1.13.1** | Шукай `evolution2-ua-0.3.20.jar` серед [випусків на GitHub](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases). Якщо 0.3.20 ще немає, зачекай на публікацію. |
+| **1.13.1** | [`evolution2-ua-0.3.20.jar`](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases/download/v0.3.20/evolution2-ua-0.3.20.jar) |
 | 1.13.0 | [`evolution2-ua-0.3.19.jar`](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases/download/v0.3.19/evolution2-ua-0.3.19.jar) |
 | 1.12.0 | [`evolution2-ua-0.3.18.jar`](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases/download/v0.3.18/evolution2-ua-0.3.18.jar) |
 
