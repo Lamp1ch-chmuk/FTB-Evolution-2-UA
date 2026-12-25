@@ -79,11 +79,18 @@
 
 | Версія FTB Evolution 2 | Український переклад |
 | --- | --- |
-| **1.13.1** | [`evolution2-ua-0.3.21.jar`](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases/download/v0.3.21/evolution2-ua-0.3.21.jar) |
+| **1.13.2** | [`evolution2-ua-0.3.22.jar`](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases/download/v0.3.22/evolution2-ua-0.3.22.jar) |
+| 1.13.1 | [`evolution2-ua-0.3.21.jar`](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases/download/v0.3.21/evolution2-ua-0.3.21.jar) |
 | 1.13.0 | [`evolution2-ua-0.3.19.jar`](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases/download/v0.3.19/evolution2-ua-0.3.19.jar) |
 | 1.12.0 | [`evolution2-ua-0.3.18.jar`](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases/download/v0.3.18/evolution2-ua-0.3.18.jar) |
 
-Для переходу з 0.3.20 на **0.3.21** залиш версію модпаку **1.13.1**. Заміни тільки JAR українізатора.
+[Опис випуску 0.3.22 для 1.13.2](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases/tag/v0.3.22) · [Опис випуску 0.3.21 для 1.13.1](https://github.com/Lamp1ch-chmuk/FTB-Evolution-2-UA/releases/tag/v0.3.21)
+
+### Обмін МЕ-комірок у 1.13.2
+
+**Якщо в тебе залишилися ME Infinity Cells**, обміняй їх у версії 1.13.2. Поклади одну стару комірку в сітку крафту без інших предметів. Переконайся, що результат дає той самий ресурс, і забери накопичувач. Для роботи встанови його в блок нескінченних накопичувачів. [Команда FTB попередила про майбутнє вилучення старих комірок](https://www.feed-the-beast.com/modpacks/135-ftb-evolution-2/changelog/100690).
+
+Обмін доступний для 14 видів комірок, зокрема для води й кругляку. Під час оновлення модпаку вони не перетворюються автоматично.
 
 ## Якщо щось не працює
 
